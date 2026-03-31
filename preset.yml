@@ -1,8 +1,9 @@
 schema_version: "1.0"
+
 preset:
   id: "pragmatic-python"
   name: "Pragmatic Python"
-  version: "1.0.0"
+  version: "2026.3.0"
   description: >
     Opinionated constitution and command overrides for Python projects.
     Enforces dependency-first development, minimal mocking, YAGNI,
@@ -10,11 +11,13 @@ preset:
   author: ""
   repository: ""
   license: "MIT"
-  requires:
-    speckit_version: ">=0.3.0"
 
-  overrides:
-    - type: "artifact"
+requires:
+  speckit_version: ">=0.3.0"
+
+provides:
+  templates:
+    - type: "template"
       name: "constitution-template"
       file: "templates/constitution-template.md"
       description: "Pragmatic Python constitution with escalation checkpoints"
@@ -26,9 +29,9 @@ preset:
       description: "Constitution command that preserves hardcoded principle sections"
       replaces: "constitution"
 
-  tags:
-    - "python"
-    - "pragmatic"
-    - "minimal-mocking"
-    - "yagni"
-    - "dependency-first"
+tags:
+  - "python"
+  - "pragmatic"
+  - "minimal-mocking"
+  - "yagni"
+  - "dependency-first"

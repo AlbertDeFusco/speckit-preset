@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0
+## 2026.3.0
 
 - Initial release
 - Constitution template with hardcoded principle sections:
